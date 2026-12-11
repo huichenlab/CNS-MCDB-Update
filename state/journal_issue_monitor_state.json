@@ -1,19 +1,19 @@
 {
   "version": 4,
-  "last_successful_run": "2026-12-10T10:29:19.528276+00:00",
+  "last_successful_run": "2026-12-11T05:57:44.699491+00:00",
   "issues": {
     "Science": {
-      "release_key": "394:6828",
+      "release_key": "394:6829",
       "volume": "394",
-      "issue": "6828",
-      "issue_date": "2026-12-03",
-      "canonical_issue_url": "https://www.science.org/toc/science/394/6828",
-      "processed_at": "2026-12-04T06:51:53.012701+00:00",
-      "pdf": "pdf/science/2026/science_v394_i6828_2026-12-03.pdf",
-      "report": "reports/science/2026/science_v394_i6828_2026-12-03.json",
+      "issue": "6829",
+      "issue_date": "2026-12-10",
+      "canonical_issue_url": "https://www.science.org/toc/science/394/6829",
+      "processed_at": "2026-12-11T05:57:44.699491+00:00",
+      "pdf": "pdf/science/2026/science_v394_i6829_2026-12-10.pdf",
+      "report": "reports/science/2026/science_v394_i6829_2026-12-10.json",
       "qa": {
         "pages": 30,
-        "bytes": 113089
+        "bytes": 113395
       },
       "delivery": "committed directly to private GitHub repository",
       "generation": "deterministic; no OpenAI or model API"
@@ -35,17 +35,17 @@
       "generation": "deterministic; no OpenAI or model API"
     },
     "Cell": {
-      "release_key": "189:24",
+      "release_key": "189:25",
       "volume": "189",
-      "issue": "24",
-      "issue_date": "2026-11-01",
-      "canonical_issue_url": "https://www.cell.com/cell/issue?pii=S0092-8674(26)X0024-X",
-      "processed_at": "2026-11-25T21:47:02.552471+00:00",
-      "pdf": "pdf/cell/2026/cell_v189_i24_2026-11-01.pdf",
-      "report": "reports/cell/2026/cell_v189_i24_2026-11-01.json",
+      "issue": "25",
+      "issue_date": "2026-12-01",
+      "canonical_issue_url": "https://www.cell.com/cell/issue?pii=S0092-8674(26)X0025-X",
+      "processed_at": "2026-12-11T05:57:44.699491+00:00",
+      "pdf": "pdf/cell/2026/cell_v189_i25_2026-12-01.pdf",
+      "report": "reports/cell/2026/cell_v189_i25_2026-12-01.json",
       "qa": {
-        "pages": 60,
-        "bytes": 209215
+        "pages": 36,
+        "bytes": 131662
       },
       "delivery": "committed directly to private GitHub repository",
       "generation": "deterministic; no OpenAI or model API"
