@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "last_successful_run": "2026-12-11T05:57:44.699491+00:00",
+  "last_successful_run": "2026-12-17T01:27:09.156103+00:00",
   "issues": {
     "Science": {
       "release_key": "394:6829",
@@ -19,17 +19,17 @@
       "generation": "deterministic; no OpenAI or model API"
     },
     "Nature": {
-      "release_key": "660:8144",
+      "release_key": "660:8145",
       "volume": "660",
-      "issue": "8144",
-      "issue_date": "2026-12-10",
-      "canonical_issue_url": "https://www.nature.com/nature/volumes/660/issues/8144",
-      "processed_at": "2026-12-10T10:29:19.528276+00:00",
-      "pdf": "pdf/nature/2026/nature_v660_i8144_2026-12-10.pdf",
-      "report": "reports/nature/2026/nature_v660_i8144_2026-12-10.json",
+      "issue": "8145",
+      "issue_date": "2026-12-17",
+      "canonical_issue_url": "https://www.nature.com/nature/volumes/660/issues/8145",
+      "processed_at": "2026-12-17T01:27:09.156103+00:00",
+      "pdf": "pdf/nature/2026/nature_v660_i8145_2026-12-17.pdf",
+      "report": "reports/nature/2026/nature_v660_i8145_2026-12-17.json",
       "qa": {
-        "pages": 24,
-        "bytes": 95030
+        "pages": 15,
+        "bytes": 65374
       },
       "delivery": "committed directly to private GitHub repository",
       "generation": "deterministic; no OpenAI or model API"
