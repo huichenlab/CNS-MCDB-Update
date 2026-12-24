@@ -1,19 +1,19 @@
 {
   "version": 4,
-  "last_successful_run": "2026-12-24T17:20:46.839765+00:00",
+  "last_successful_run": "2026-12-24T23:03:20.161745+00:00",
   "issues": {
     "Science": {
-      "release_key": "394:6830",
+      "release_key": "394:6831",
       "volume": "394",
-      "issue": "6830",
-      "issue_date": "2026-12-17",
-      "canonical_issue_url": "https://www.science.org/toc/science/394/6830",
-      "processed_at": "2026-12-17T22:12:51.163468+00:00",
-      "pdf": "pdf/science/2026/science_v394_i6830_2026-12-17.pdf",
-      "report": "reports/science/2026/science_v394_i6830_2026-12-17.json",
+      "issue": "6831",
+      "issue_date": "2026-12-24",
+      "canonical_issue_url": "https://www.science.org/toc/science/394/6831",
+      "processed_at": "2026-12-24T23:03:20.161745+00:00",
+      "pdf": "pdf/science/2026/science_v394_i6831_2026-12-24.pdf",
+      "report": "reports/science/2026/science_v394_i6831_2026-12-24.json",
       "qa": {
-        "pages": 27,
-        "bytes": 103494
+        "pages": 33,
+        "bytes": 122717
       },
       "delivery": "committed directly to private GitHub repository",
       "generation": "deterministic; no OpenAI or model API"
